@@ -1,0 +1,5 @@
+body{margin:0;background:#07080c;color:#eef0f6;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:64px 24px}
+h1{font-size:30px;letter-spacing:-.02em;margin:0 0 6px}h2{font-size:18px;margin:32px 0 6px}
+p,li{color:#b3b7c5}.muted{color:#8a8e9c;font-size:14px}a{color:#b9b1ff}
+.mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#9085e9,#3987e5 55%,#199e70);margin-bottom:20px}
